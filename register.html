@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Register | SmartAITools</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+<div class="login-container">
+
+<h1>Create Account</h1>
+
+<form id="registerForm"></form>
+
+<input type="text" placeholder="Full Name">
+
+<input type="email" placeholder="Email">
+
+<input type="password" placeholder="Password">
+
+<button class="btn">
+
+Create Account
+
+</button>
+
+</form>
+
+</div>
+<script src="js/auth.js"></script>
+
+<script>
+document.querySelector("form").addEventListener("submit", function(e) {
+
+    e.preventDefault();
+
+    registerUser(
+        this[0].value,
+        this[1].value,
+        this[2].value
+    );
+
+});
+</script>
+
+</body>
+
+</html>
+<script src="js/auth.js"></script>

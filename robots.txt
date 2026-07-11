@@ -1,0 +1,12 @@
+# ===========================================
+# SmartAITools - robots.txt
+# ===========================================
+
+User-agent: *
+
+Allow: /
+
+Disallow: /admin/
+Disallow: /private/
+
+Sitemap: https://www.smartaitools.com/sitemap.xml

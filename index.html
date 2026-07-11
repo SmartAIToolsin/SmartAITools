@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SmartAITools - Discover the Best AI Tools</title>
+    <meta name="description" content="Discover, compare and explore the best AI tools for writing, coding, image generation, video editing, business and productivity.">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" type="image/png" href="images/favicon.png">
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="container header-container">
+            <a href="index.html" class="logo">
+                <img src="images/logo.png" alt="SmartAITools Logo" class="logo-img">
+                <span>SmartAITools</span>
+            </a>
+
+            <nav class="navbar">
+                <a href="index.html">Home</a>
+                <a href="tools.html">AI Tools</a>
+                <a href="#">Categories</a>
+                <a href="#">Blog</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+
+            <div class="header-actions">
+                <a href="favorites.html" class="btn">❤️ Favorites</a>
+                <a href="login.html" class="btn" id="loginBtn">Login</a>
+                <a href="register.html" class="btn" id="registerBtn">Register</a>
+                <div id="userArea"></div>
+                <button id="themeBtn" class="icon-btn">🌙</button>
+                <button id="menuBtn" class="icon-btn">☰</button>
+            </div>
+        </div>
+    </header> <section class="hero">
+        <div class="container hero-container">
+            <div class="hero-content">
+                <h1>Discover the Best AI Tools</h1>
+                <p>
+                    Explore, compare, and discover the most powerful AI tools for writing, coding, image generation, business, and productivity.
+                </p>
+
+                <div class="search-box">
+                    <input type="text" id="searchInput" placeholder="Search for AI tools...">
+                    <div id="searchSuggestions" class="search-suggestions"></div>
+                    <button type="button" id="searchBtn">Search</button>
+                </div>
+
+                <div class="popular-tags">
+                    <span>Popular:</span>
+                    <a href="#">Chat AI</a>
+                    <a href="#">Writing</a>
+                    <a href="#">Image Generation</a>
+                    <a href="#">Coding</a>
+                </div>
+            </div> </div> </section> <section class="stats">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <h2>10,000+</h2>
+                    <p>AI Tools</p>
+                </div>
+
+                <div class="stat-card">
+                    <h2>150+</h2>
+                    <p>Categories</p>
+                </div>
+
+                <div class="stat-card">
+                    <h2>1M+</h2>
+                    <p>Monthly Visitors</p>
+                </div>
+
+                <div class="stat-card">
+                    <h2>Daily</h2>
+                    <p>Updated</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="categories">
+        <div class="container">
+            <div class="section-heading">
+                <h2>Browse AI Categories</h2>
+                <p>Explore AI tools by category and find the perfect solution.</p>
+            </div>
+
+            <div class="categories-grid">
+                <a href="tools.html?category=Chat AI" class="category-card">
+                    <div class="category-icon">💬</div>
+                    <h3>Chat AI</h3>
+                    <span>125 Tools</span>
+                </a>
+
+                <a href="tools.html?category=Writing AI" class="category-card">
+                    <div class="category-icon">✍️</div>
+                    <h3>Writing AI</h3>
+                    <span>98 Tools</span>
+                </a>
+
+                <a href="tools.html?category=Image AI" class="category-card">
+                    <div class="category-icon">🎨</div>
+                    <h3>Image AI</h3>
+                    <span>150 Tools</span>
+                </a>
+
+                <a href="tools.html?category=Video AI" class="category-card">
+                    <div class="category-icon">🎬</div>
+                    <h3>Video AI</h3>
+                    <span>82 Tools</span>
+                </a>
+
+                <a href="tools.html?category=Coding AI" class="category-card">
+                    <div class="category-icon">💻</div>
+                    <h3>Coding AI</h3>
+                    <span>135 Tools</span>
+                </a>
+
+                <a href="tools.html?category=Marketing AI" class="category-card">
+                    <div class="category-icon">📈</div>
+                    <h3>Marketing AI</h3>
+                    <span>64 Tools</span>
+                </a>
+
+                <a href="tools.html?category=Business AI" class="category-card">
+                    <div class="category-icon">🏢</div>
+                    <h3>Business AI</h3>
+                    <span>56 Tools</span>
+                </a>
+
+                <a href="tools.html?category=Productivity AI" class="category-card">
+                    <div class="category-icon">⚡</div>
+                    <h3>Productivity AI</h3>
+                    <span>90 Tools</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section class="featured-tools">
+        <div class="container">
+            <div class="section-heading">
+                <h2>Featured AI Tools</h2>
+                <p>Explore the most popular AI tools trusted by millions.</p>
+            </div>
+
+            <div class="filter-bar">
+                <select id="categoryFilter">
+                    <option value="All">All Categories</option>
+                    <option value="Chat AI">Chat AI</option>
+                    <option value="Writing AI">Writing AI</option>
+                    <option value="Image AI">Image AI</option>
+                    <option value="Coding AI">Coding AI</option>
+                    <option value="Design AI">Design AI</option>
+                </select>
+
+                <select id="pricingFilter">
+                    <option value="All">All Pricing</option>
+                    <option value="Free">Free</option>
+                    <option value="Paid">Paid</option>
+                    <option value="Free + Paid">Free + Paid</option>
+                </select>
+
+                <select id="sortFilter">
+                    <option value="default">Sort By</option>
+                    <option value="rating">Highest Rating</option>
+                    <option value="name">A-Z</option>
+                </select>
+            </div>
+
+            <div id="toolContainer" class="tools-grid"></div>
+            <div id="pagination" class="pagination"></div>
+        </div>
+    </section>
+
+    <section class="trending-tools">
+        <div class="container">
+            <div class="section-heading">
+                <h2>🔥 Trending AI Tools</h2>
+                <p>Most popular AI tools this week.</p>
+            </div>
+            <div id="trendingContainer" class="tools-grid"></div>
+        </div>
+    </section>
+
+    <section class="latest-tools">
+        <div class="container">
+            <div class="section-heading">
+                <h2>🆕 Latest AI Tools</h2>
+                <p>Recently added AI tools.</p>
+            </div>
+            <div id="latestContainer" class="tools-grid"></div>
+        </div>
+
+    
+    </footer>
+
+    <script src="js/data.js"></script>
+    <script src="js/pagination.js"></script>
+    <script src="js/favorites.js"></script>
+    <script src="js/script.js"></script>
+    <script src="js/auth.js"></script>
+
+
+<div class="container">
+
+<div class="section-heading">
+<h2>Why Choose SmartAITools?</h2>
+<p>Everything you need to discover the best AI tools.</p>
+</div>
+
+<div class="stats-grid">
+
+<div class="stat-card">
+<h2>100+</h2>
+<p>AI Tools</p>
+</div>
+
+<div class="stat-card">
+<h2>20+</h2>
+<p>Categories</p>
+</div>
+
+<div class="stat-card">
+<h2>Free</h2>
+<p>No Cost</p>
+</div>
+
+<div class="stat-card">
+<h2>24/7</h2>
+<p>Updated</p>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="featured-tools">
+    <div class="container">
+
+        <div class="section-heading">
+            <h2>🔥 Featured AI Tools</h2>
+            <p>Our editor's top AI tool recommendations.</p>
+        </div>
+
+        <div id="featuredTools" class="tools-grid"></div>
+
+    </div>
+</section>
+
+<section class="newsletter">
+
+<div class="newsletter-box">
+
+<h2>Never Miss New AI Tools</h2>
+
+<p>Join SmartAITools and stay updated with the latest AI tools.</p>
+
+<input type="email" placeholder="Enter your email">
+
+<a href="#" class="btn">Subscribe</a>
+
+</div>
+
+</section>
+
+<footer class="footer">
+        <div class="container">
+            <h2>🤖 SmartAITools</h2>
+            <p>Discover the world's best AI tools in one place.</p>
+            <br>
+            <p>
+                <a href="about.html">About</a> |
+                <a href="contact.html">Contact</a> |
+                <a href="privacy.html">Privacy</a> |
+                <a href="terms.html">Terms</a>
+            </p>
+            <br>
+            <p>© 2026 SmartAITools. All Rights Reserved.</p>
+        </div>
+
+</body>
+</html>
